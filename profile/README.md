@@ -27,7 +27,7 @@ Evoluir como desenvolvedores, construir projetos criativos e, futuramente, torna
 ## 🧰 Tecnologias
 
 Exploramos diferentes linguagens, ferramentas e tecnologias de acordo com cada projeto, buscando aprender, melhorar nossas habilidades e encontrar novas formas de desenvolver.
-Exemplares com experiência: C , Python , Java e Javascript.
+Exemplares com experiência: C , Python , Java , Javascript , API , SQL e etc.
 
 ## 🤝 Nossa filosofia
 
